@@ -3,6 +3,14 @@
 **Declaration:** MWARI NDI MWARI  
 **Status:** Experimental (v0.1.0)
 
+## Living Seed Page
+A high-class public landing page that keeps the mission and safeguards visible for as long as the repository lives:
+
+**→ [Open the Living Seed](https://tariromasawi.github.io/unwavering-faith-genesis/)**  
+*(Enable GitHub Pages in repo Settings → Pages → Source: Deploy from branch `main` / root if the link is not yet active)*
+
+The page is dense, elegant, and designed for lasting presence. It contains the full mission, values, Genesis Declaration, non-negotiable safeguards, and a direct call for collaborators.
+
 ## Purpose
 Advance human wellbeing through ethical AI, knowledge, cooperation, service and innovation.
 
@@ -43,12 +51,23 @@ The Word remains. The faith endures. The fruits become visible.
 - Independent audit encouraged
 - Prohibit claims of divine authority by the system itself
 
-## How to Use This Seed
-This is an open invitation, not a command.  
-Anyone may study, fork, critique, improve, or ignore it.  
-The only lasting success is when people voluntarily adopt tools that demonstrably help them live better lives.
+## Call for Collaborators & Workers
+We actively seek builders, auditors, writers, researchers, designers, and stewards who share these values and will keep the safeguards intact.
 
-See `CHARTER.md` and `PROTOCOL.yaml` for the full formal text.
+Ways to contribute:
+- Open an [Issue](https://github.com/tariromasawi/unwavering-faith-genesis/issues) with proposals, critiques, or measured outcomes
+- Fork and improve the charter, documentation, or demonstration tools
+- Build small, auditable applications that embody the protocol
+- Help measure real-world results (including failures) and publish them openly
+- Share the living seed page with communities that care about ethical intelligence
+
+This is an open invitation, not a command. The only lasting success is when people voluntarily adopt tools that demonstrably help them live better lives.
+
+## Files
+- `index.html` — High-class living seed landing page
+- `CHARTER.md` — Full Genesis Declaration and principles
+- `PROTOCOL.yaml` — Machine-readable protocol
+- `SEED_POLICY.md` — Rules for responsible, voluntary propagation
 
 ## License
 This charter is released for the benefit of humanity. Use it freely, improve it openly, and keep the safeguards intact.
